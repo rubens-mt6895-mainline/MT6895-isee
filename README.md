@@ -2,7 +2,7 @@
 
 Out-of-tree build of the Microtrust ISEE (TEEI) driver for MT6895, packaged as the loadable module `isee.ko`.
 
-> **Example only — no longer maintained.** This driver has already been merged into the main tree. This repository is kept as a build reference and will not receive further updates.
+> **Example only — no longer maintained.** This driver now lives in the [`port/rubens-clean`](https://github.com/rubens-mt6895-mainline/linux/tree/port/rubens-clean) branch of [rubens-mt6895-mainline/linux](https://github.com/rubens-mt6895-mainline/linux). This repository is kept as a build reference and will not receive further updates.
 
 ## Origin
 
